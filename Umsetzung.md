@@ -14,9 +14,9 @@
 ### Formulare
 * Anmeldeformular, indem sich der Nutzer ein Profil anlegen kann, um einem Chat beizutreten
 
-###Model-View-Controller
+### Model-View-Controller
 
-###Suchformular/Filter
+### Suchformular/Filter
 * Durchsuchen der Chats
 * Durchsuchen der Nachrichten
 
