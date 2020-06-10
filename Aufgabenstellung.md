@@ -1,4 +1,3 @@
-# Aufgabenstellung
 ## Rahmenbedingungen
 * Erstellen einer dynamischen Webanwendung
 * 2 nutzerrelevante Transferobjekte (mindestens eines persistent)
