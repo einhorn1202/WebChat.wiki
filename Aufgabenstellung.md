@@ -9,8 +9,14 @@
 * Bearbeitung der Aufgabe durch max. 2-3 Personen
 * Einbindung von CSS
 
-## Funktionale Anforderungen
+## Funktionale Anforderungen 
 * Benutzerregistrierung
 * Benutzeranmeldung
-* Nachrichten an andere Nutzer schreiben
-* Alle eigenen Nachrichten anzeigen
+* Benutzer bearbeiten
+* Channel erstellen
+* Channel beitreten
+* Channel verlassen
+* Channel über einen Link anderen Personen zur Verfügung stellen
+* Channel löschen
+* Nachrichten an einen Channel senden
+
