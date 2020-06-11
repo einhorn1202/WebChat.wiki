@@ -27,9 +27,14 @@
 * Durchsuchen der Nachrichten
 
 ### Nutzen der 3-Schichtenarchitektur
-* Presentation Layer
-* Business Logic
-* Data Access Layer
+## Presentation Layer
+  * Beinhaltet den Dispatcher, der einzelne Aktionen verwaltet und an entsprechende Views weitergibt
+## Business Logic
+  * UserManager, implementiert getter, setter und die CRUD-Operationen
+  * MassegeManager, implementiert getter, setter und die CRUD-Operationen
+  * ChannelManager, implementiert getter, setter und die CRUD-Operationen
+
+## Data Access Layer
   * User Interface, über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
  * Channel Interface, über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
   * Factory, über die auf Objekte zugegriffen werden kann
