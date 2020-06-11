@@ -3,18 +3,18 @@
   * Repräsentiert den Nutzer
   * Beinhaltet getter und setter Methoden
 * ChannelBean
-  * Repräsentiert den Chatraum
+  * Repräsentiert den Channel
   * Beinhaltet getter und setter Methoden
 * MassageBean
   * Repräsentiert eine Nachricht
   * Beinhaltet getter und setter Methoden
 
 ## ListView
-* Liste der Chaträume, in denen sich der Nutzer befindet
+* Liste der Channel, in denen sich der Nutzer befindet
 * Liste der Teilnehmer, die sich in einem Chat befinden
 
 ## DetailView
-* Spezifischer Chat
+* Spezifischer Channel
 * Profil bearbeiten
 
 ## Formulare
@@ -29,7 +29,7 @@
 * Dispatcher(-servlet)
 
 ## Suchformular/Filter
-* Durchsuchen der Chats
+* Durchsuchen der Channel
 * Durchsuchen der Nachrichten
 
 ## Nutzen der 3-Schichtenarchitektur
