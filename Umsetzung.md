@@ -21,6 +21,12 @@
 * Anmeldeformular, in dem sich der Nutzer ein Profil anlegen kann, um einem Chat beizutreten. Ist der Nutzer nicht angemeldet, muss er sich über das Formular erst registieren, um 
 
 ## Model-View-Controller
+### Model
+* Transferobjekte (UserBean, ChannelBean, MessageBean)
+### View
+* JSP-Seiten
+### Controller
+* Dispatcher(-servlet)
 
 ## Suchformular/Filter
 * Durchsuchen der Chats
@@ -29,16 +35,16 @@
 ## Nutzen der 3-Schichtenarchitektur
 ### Presentation Layer
 #### Greift auf Manager zu 
-  * Beinhaltet den Dispatcher, der einzelne Aktionen verwaltet und an entsprechende Views weitergibt
+* Beinhaltet den Dispatcher, der einzelne Aktionen verwaltet und an entsprechende Views weitergibt
 
 ### Business Logic
 #### Greift auf DAOs zu
-  * UserManager, beinhaltet getter, setter und die CRUD-Operationen, kann über das UserDAO 
-  * MassegeManager, beinhaltet getter, setter und die CRUD-Operationen
-  * ChannelManager, beinhaltet getter, setter und die CRUD-Operationen
+* UserManager, implementiert getter, setter und die CRUD-Operationen
+* MassegeManager, implementiert getter, setter und die CRUD-Operationen
+* ChannelManager, implementiert getter, setter und die CRUD-Operationen
 
 ### Data Access Layer
 #### greift auf Transfer-Objekte zu
-  * UserDAO (Interface), über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
- * ChannelDAO (Interface), über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
-  * Factory, die DAO-Objekte instantiiert und verwaltet, stellt diese dann der Anwendung zur Verfügung
+* UserDAO (Interface), über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
+* ChannelDAO (Interface), über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
+* Factory, die DAO-Objekte instantiiert und verwaltet, stellt diese dann der Anwendung zur Verfügung
