@@ -1,18 +1,24 @@
 ### Transferobjekte
 * UserBean
   * Repräsentiert den Nutzer
+  * Beinhaltet getter und setter Methoden
 * ChannelBean
   * Repräsentiert den Chatraum
+  * Beinhaltet getter und setter Methoden
 * MassageBean
   * Repräsentiert eine Nachricht
+  * Beinhaltet getter und setter Methoden
 
-### Listview
+### ListView
 * Liste der Chaträume, in denen sich der Nutzer befindet
 * Liste der Teilnehmer, die sich in einem Chat befinden
-### Detailview
+
+### DetailView
 * Spezifischer Chat
+* Profil bearbeiten
+
 ### Formulare
-* Anmeldeformular, indem sich der Nutzer ein Profil anlegen kann, um einem Chat beizutreten
+* Anmeldeformular, in dem sich der Nutzer ein Profil anlegen kann, um einem Chat beizutreten. Ist der Nutzer nicht angemeldet, muss er sich über das Formular erst registieren, um 
 
 ### Model-View-Controller
 
@@ -21,8 +27,13 @@
 * Durchsuchen der Nachrichten
 
 ### Nutzen der 3-Schichtenarchitektur
-* Data Access Layer
 * Presentation Layer
 * Business Logic
+* Data Access Layer
+  * User Interface, über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
+ * Channel Interface, über das User-Objekte gelöscht, geupdated und hinzugefügt werden können
+  * Factory, über die auf Objekte zugegriffen werden kann
+
+
 
 ###
